@@ -1,5 +1,5 @@
 const DAILY_RATES = {
-  updated: "Automatic update: December 05, 2026 07:40 UTC",
+  updated: "Automatic update: December 05, 2026 17:10 UTC",
 
   fuel: {
     petrol: 143.33,
@@ -8,19 +8,19 @@ const DAILY_RATES = {
   },
 
   metals: {
-    gold24kTola: 405800.00,
-    gold24k10g: 347913.69,
-    gold24kGram: 34791.37,
-    gold22kTola: 371983.33,
-    silverTola: 6794.00,
-    silver10g: 5824.85,
-    silverGram: 582.49
+    gold24kTola: 391345.60,
+    gold24k10g: 335521.17,
+    gold24kGram: 33552.12,
+    gold22kTola: 358733.47,
+    silverTola: 4777.32,
+    silver10g: 4095.85,
+    silverGram: 409.59
   },
 
   currency: {
-    usd: 276.2500,
+    usd: 275.5801,
     aed: 3.6725,
-    sar: 3.7465,
+    sar: 3.7557,
     gbp: 0.7698
   }
 };
