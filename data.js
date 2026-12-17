@@ -8,13 +8,13 @@ const DAILY_RATES = {
   },
 
   metals: {
-    gold24kTola: 384957.95,
-    gold24k10g: 330044.70,
-    gold24kGram: 33004.47,
-    gold22kTola: 352878.12,
-    silverTola: 4514.80,
-    silver10g: 3870.78,
-    silverGram: 387.08
+    gold24kTola: 404500.00,
+    gold24k10g: 346799.13,
+    gold24kGram: 34679.91,
+    gold22kTola: 370791.67,
+    silverTola: 6794.00,
+    silver10g: 5824.85,
+    silverGram: 582.49
   },
 
   currency: {
