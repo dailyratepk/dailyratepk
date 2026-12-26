@@ -1,5 +1,5 @@
 const DAILY_RATES = {
-  updated: "Automatic update: December 26, 2026 02:57 UTC",
+  updated: "Automatic update: December 26, 2026 09:51 UTC",
 
   fuel: {
     petrol: 143.33,
